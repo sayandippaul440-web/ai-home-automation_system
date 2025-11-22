@@ -1,0 +1,2 @@
+# ai-home-automation_system
+An Event Management web-app powered by React.js and created to have a single portal where the college students can view all the upcomming events by different commitees in one place.
